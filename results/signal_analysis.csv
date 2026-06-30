@@ -1,0 +1,18 @@
+method,horizon,pearson_r,pearson_p,spearman_rho,spearman_p,n,analysis,mean_spread,mean_top_half,mean_bot_half,t_stat,p_value,n_days,test,raw_p,corrected_p,survives_bonferroni,r_next,p_next,r_prev,p_prev
+LM,1-day,-0.0816,0.4196,-0.1094,0.2787,100.0,time_series_correlation,,,,,,,,,,,,,,
+LM,3-day,-0.0896,0.4384,-0.1598,0.165,77.0,time_series_correlation,,,,,,,,,,,,,,
+FinBERT,1-day,-0.3435,0.0005,-0.2479,0.0129,100.0,time_series_correlation,,,,,,,,,,,,,,
+FinBERT,3-day,-0.0119,0.9181,0.0208,0.8577,77.0,time_series_correlation,,,,,,,,,,,,,,
+LM,1-day,,,,,,cross_sectional_sort,0.00229,0.00305,0.00075,0.208,0.8387,13.0,,,,,,,,
+LM,3-day,,,,,,cross_sectional_sort,0.00081,-0.01118,-0.01199,0.055,0.9576,11.0,,,,,,,,
+FinBERT,1-day,,,,,,cross_sectional_sort,-0.01401,-0.00369,0.01032,-1.7,0.1149,13.0,,,,,,,,
+FinBERT,3-day,,,,,,cross_sectional_sort,0.01759,0.00032,-0.01726,0.991,0.3449,11.0,,,,,,,,
+,,,,,,,bonferroni_correction,,,,,,,LM corr 1-day,0.4196,1.0,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,LM corr 3-day,0.4384,1.0,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,FinBERT corr 1-day,0.0005,0.004,True,,,,
+,,,,,,,bonferroni_correction,,,,,,,FinBERT corr 3-day,0.9181,1.0,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,LM sort 1-day,0.8387,1.0,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,LM sort 3-day,0.9576,1.0,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,FinBERT sort 1-day,0.1149,0.9192,False,,,,
+,,,,,,,bonferroni_correction,,,,,,,FinBERT sort 3-day,0.3449,1.0,False,,,,
+,,,,,,100.0,placebo_test,,,,,,,,,,,-0.3435,0.0005,0.2505,0.0119

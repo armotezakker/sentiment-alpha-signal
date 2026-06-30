@@ -1,0 +1,151 @@
+ticker,timestamp,headline,naive_score,finbert_score
+AAPL,2026-06-29 15:06:05+00:00,Why Samsung & SK Hynix are investing so much in South Korea's AI build-out,0.0,0.04686743766069412
+AAPL,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+AAPL,2026-06-30 10:26:16+00:00,Loop Says Apple (AAPL) Is Looking to China for Memory Supply Relief,0.0,0.4568338394165039
+AAPL,2026-06-30 10:11:50+00:00,Trump Threatens 100% Tariffs Over Digital Taxes. These 5 Tech Stocks Are Most at Risk,0.0,-0.024220522493124008
+AAPL,2026-06-30 09:53:00+00:00,High Memory Costs Are Increasing AI Development Costs. Time to Sell AI Stocks?,0.0,-0.18388116359710693
+AAPL,2026-06-30 09:38:46+00:00,"Dow Builds on 52,000 Breakthrough as Markets Rise to Close a Strong First Half",0.15384615384615385,0.8894849419593811
+AAPL,2026-06-30 09:36:19+00:00,UK watchdog proposes changes to Apple and Google’s app stores payment rules,0.0,-0.10717524588108063
+AAPL,2026-06-30 09:32:33+00:00,AAPL Stock Dips Premarket: Report Says Apple Is 'Concerned' Over Tata Data Leak Exposing Confidential iPhone Files,-0.058823529411764705,-0.9479935765266418
+AAPL,2026-06-30 09:26:00+00:00,"Ranking Wall Street's Trillion-Dollar Stocks From Most to Least Attractive, Based on Future Cash Flow",0.058823529411764705,0.8423009514808655
+AAPL,2026-06-30 09:00:51+00:00,Chip Stocks’ Best Quarter Ever Is Ending With Some Wild Swings,0.09090909090909091,0.25154417753219604
+MSFT,2026-06-30 10:00:00+00:00,Tech stocks on pace for best 6 months since 2023 — even with much of the 'Magnificent 7' in the 'penalty box': Chart of the Day,0.0,0.4838773012161255
+MSFT,2026-06-29 14:12:25+00:00,Why AI is the core of the 'Back to the Future' trade,0.0,0.014379110187292099
+MSFT,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+MSFT,2026-06-30 10:25:39+00:00,Microsoft (MSFT) AI Story Gains Momentum with Deutsche Bank Call and CIO Survey,0.07692307692307693,0.8546131253242493
+MSFT,2026-06-30 10:11:50+00:00,Trump Threatens 100% Tariffs Over Digital Taxes. These 5 Tech Stocks Are Most at Risk,0.0,-0.024220522493124008
+MSFT,2026-06-30 09:38:46+00:00,"Dow Builds on 52,000 Breakthrough as Markets Rise to Close a Strong First Half",0.15384615384615385,0.8894849419593811
+MSFT,2026-06-30 09:26:00+00:00,"Ranking Wall Street's Trillion-Dollar Stocks From Most to Least Attractive, Based on Future Cash Flow",0.058823529411764705,0.8423009514808655
+MSFT,2026-06-30 09:00:51+00:00,Chip Stocks’ Best Quarter Ever Is Ending With Some Wild Swings,0.09090909090909091,0.25154420733451843
+MSFT,2026-06-30 04:00:18+00:00,Magnificent Seven stocks shed $2.3tn in Wall Street tech rotation,0.0,-0.9653218388557434
+MSFT,2026-06-30 02:40:10+00:00,"Tech Experts Warn: Memory Shortage Crisis Won’t Ease Until 2028, and RAM Makers Have No Incentive to Fix It",-0.05263157894736842,-0.8690499067306519
+GOOGL,2026-06-30 10:00:00+00:00,Tech stocks on pace for best 6 months since 2023 — even with much of the 'Magnificent 7' in the 'penalty box': Chart of the Day,0.0,0.4838773310184479
+GOOGL,2026-06-29 19:32:30+00:00,"Alphabet joins the Dow, Verizon-BT deal, Comcast plans split into 2 companies",0.0,0.016982778906822205
+GOOGL,2026-06-29 14:05:00+00:00,The next investing opportunity may be outside Big Tech,0.0,0.16032536327838898
+GOOGL,2026-06-30 10:25:00+00:00,Alphabet Just Joined the Dow Jones Industrial Average. 3 Dow Dividend Stocks to Buy Now.,0.0,0.03407251834869385
+GOOGL,2026-06-30 10:11:50+00:00,Trump Threatens 100% Tariffs Over Digital Taxes. These 5 Tech Stocks Are Most at Risk,0.0,-0.024220522493124008
+GOOGL,2026-06-30 09:38:46+00:00,"Dow Builds on 52,000 Breakthrough as Markets Rise to Close a Strong First Half",0.15384615384615385,0.8894849419593811
+GOOGL,2026-06-30 09:36:19+00:00,UK watchdog proposes changes to Apple and Google’s app stores payment rules,0.0,-0.10717524588108063
+GOOGL,2026-06-30 09:26:00+00:00,"Ranking Wall Street's Trillion-Dollar Stocks From Most to Least Attractive, Based on Future Cash Flow",0.058823529411764705,0.8423009514808655
+GOOGL,2026-06-30 09:00:51+00:00,Chip Stocks’ Best Quarter Ever Is Ending With Some Wild Swings,0.09090909090909091,0.25154417753219604
+GOOGL,2026-06-30 08:49:52+00:00,"Tesla's Robotaxi Math Doesn't Work With Human Safety Drivers, Gary Black Says",0.0,-0.06893851608037949
+AMZN,2026-06-29 20:46:41+00:00,Retail 'FOMO' drives record SpaceX Options volume following blockbuster IPO,0.1,0.9066384434700012
+AMZN,2026-06-29 14:05:00+00:00,The next investing opportunity may be outside Big Tech,0.0,0.1603253334760666
+AMZN,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+AMZN,2026-06-30 10:11:50+00:00,Trump Threatens 100% Tariffs Over Digital Taxes. These 5 Tech Stocks Are Most at Risk,0.0,-0.024220522493124008
+AMZN,2026-06-30 09:38:46+00:00,"Dow Builds on 52,000 Breakthrough as Markets Rise to Close a Strong First Half",0.15384615384615385,0.8894849419593811
+AMZN,2026-06-30 09:26:00+00:00,"Ranking Wall Street's Trillion-Dollar Stocks From Most to Least Attractive, Based on Future Cash Flow",0.058823529411764705,0.8423009514808655
+AMZN,2026-06-30 09:00:51+00:00,Chip Stocks’ Best Quarter Ever Is Ending With Some Wild Swings,0.09090909090909091,0.25154417753219604
+AMZN,2026-06-30 08:49:52+00:00,"Tesla's Robotaxi Math Doesn't Work With Human Safety Drivers, Gary Black Says",0.0,-0.06893851608037949
+AMZN,2026-06-30 06:34:00+00:00,Amazon Sued by Australian Watchdog Over Streaming Contracts,0.0,-0.9274195432662964
+AMZN,2026-06-30 04:00:18+00:00,Magnificent Seven stocks shed $2.3tn in Wall Street tech rotation,0.0,-0.9653218388557434
+NVDA,2026-06-28 22:42:30+00:00,"Stock market today: Dow closes above 52,000 for first time, S&P 500 and Nasdaq rally as tech gains",0.058823529411764705,0.6449653506278992
+NVDA,2026-06-29 15:06:05+00:00,Why Samsung & SK Hynix are investing so much in South Korea's AI build-out,0.0,0.04686743766069412
+NVDA,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+NVDA,2026-06-29 13:07:53+00:00,"Nvidia, Micron, and Broadcom hold the stock market's fate in the palm of their hands",0.0,-0.09522774070501328
+NVDA,2026-06-30 10:32:00+00:00,"After Gaining 800% in 1 Year, Wall Street Just Upgraded Micron to ""Strong Buy"" -- Unanimously. Here's Why.",0.125,0.2931697368621826
+NVDA,2026-06-30 10:27:36+00:00,SpaceX (SPCX) Faces Valuation Test as Argus Initiates Coverage With Hold,0.0,0.7489635348320007
+NVDA,2026-06-30 10:27:29+00:00,Penguin Solutions (PENG) Upgrades ClusterWareAI With AI Agent and GPU Automation,0.0,0.39252546429634094
+NVDA,2026-06-30 10:27:22+00:00,ON Semiconductor’s (ON) Synaptics Acquisition Draws Caution From TD Cowen,0.0,-0.003433018922805786
+NVDA,2026-06-30 10:27:17+00:00,International Business Machines (IBM) Takes Aim at AI Cyber Risks and Next-Generation Computing With Two Major Announcements,0.0,0.1378326714038849
+NVDA,2026-06-30 10:26:46+00:00,Goldman Highlights American Tower (AMT) Diversification and Data Center Exposure,0.0,0.24443259835243225
+TSLA,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+TSLA,2026-06-30 10:31:34+00:00,"Panasonic to localise its US data centre battery production, CEO says",0.0,0.7637537717819214
+TSLA,2026-06-30 10:25:58+00:00,Tesla (TSLA) Delivery Outlook Improves as Morgan Stanley Keeps Equal Weight Rating,0.08333333333333333,0.9324292540550232
+TSLA,2026-06-30 08:49:52+00:00,"Tesla's Robotaxi Math Doesn't Work With Human Safety Drivers, Gary Black Says",0.0,-0.06893851608037949
+TSLA,2026-06-30 08:46:55+00:00,"Nasdaq, S&P 500, Dow Futures Hold Steady Ahead Of JOLTS Report, Nike Earnings: Why SLS, TSLA, SPCX, SNDK, AVAV, JACK Are In Focus",0.0,0.0836116150021553
+TSLA,2026-06-30 07:35:53+00:00,Tesla Stock Surges 8% After FSD v14 Lite Update Launches,0.0,0.8521469235420227
+TSLA,2026-06-30 06:17:41+00:00,TSLA Stock Trims Losses Overnight: Tesla Cybercab Starts Austin Tests Without ‘Steering Wheel Or Pedals’,-0.06666666666666667,-0.03038117289543152
+TSLA,2026-06-30 05:00:46+00:00,"TSLA Q2 Deliveries May Miss Estimates, But Cantor Says AI, Robotics, Chips Could Drive 'Transformational' 2026",0.0,0.4319295883178711
+TSLA,2026-06-30 04:50:00+00:00,Prediction: Tesla Stock Could Go Parabolic After July 2,0.0,-0.6254398822784424
+TSLA,2026-06-30 04:00:18+00:00,Magnificent Seven stocks shed $2.3tn in Wall Street tech rotation,0.0,-0.9653218388557434
+META,2026-06-29 20:46:41+00:00,Retail 'FOMO' drives record SpaceX Options volume following blockbuster IPO,0.1,0.9066384434700012
+META,2026-06-29 13:43:33+00:00,'Magnificent 7' stocks are having a dreadful year,0.0,-0.9609187245368958
+META,2026-06-30 10:11:50+00:00,Trump Threatens 100% Tariffs Over Digital Taxes. These 5 Tech Stocks Are Most at Risk,0.0,-0.024220522493124008
+META,2026-06-30 09:00:51+00:00,Chip Stocks’ Best Quarter Ever Is Ending With Some Wild Swings,0.09090909090909091,0.25154417753219604
+META,2026-06-30 05:01:00+00:00,AOL Returns to Wall Street With a Strange New Name and Big Debt,0.0,0.28588441014289856
+META,2026-06-30 04:00:18+00:00,Magnificent Seven stocks shed $2.3tn in Wall Street tech rotation,0.0,-0.9653218388557434
+META,2026-06-29 23:51:17+00:00,House Passes Online Safety Bill as Senate Eyes Stricter Push,0.0,0.10214754939079285
+META,2026-06-29 21:45:07+00:00,Meta Platforms (META) Exceeds Market Returns: Some Facts to Consider,0.0,0.018068498000502586
+META,2026-06-29 20:44:56+00:00,Google and Tesla Wrap Up a Magnificent Day,0.0,0.1944107860326767
+META,2026-06-29 20:32:04+00:00,Amazon Stock Climbs During Strong Day For Magnificent Seven,0.1111111111111111,0.8355190753936768
+AMD,2026-06-29 15:06:05+00:00,Why Samsung & SK Hynix are investing so much in South Korea's AI build-out,0.0,0.04686732962727547
+AMD,2026-06-30 09:22:00+00:00,Nvidia vs. AMD: Which AI CPU Stock Is the Better Buy?,0.09090909090909091,0.023709025233983994
+AMD,2026-06-30 06:55:47+00:00,NVDA Stock Eyes Worst First Half Since 2022: Retail Patience Wears Thin As Board Member Trims Stake For Third Time This Year,0.0,-0.9163872003555298
+AMD,2026-06-29 20:37:15+00:00,"Tech rebound lifts Dow to record, yen hits 40-year low against dollar",0.08333333333333333,-0.529555082321167
+AMD,2026-06-29 20:37:06+00:00,The Margin Squeeze Threatening Intel Stock,-0.16666666666666666,-0.9038072228431702
+AMD,2026-06-29 20:09:03+00:00,Nvidia Is Still a Bargain. Analysts See 57% Upside in NVDA Stock.,0.0,-0.03822451829910278
+AMD,2026-06-29 19:25:01+00:00,Micron and Intel Lead Chip Selloff,0.0,-0.8207998275756836
+AMD,2026-06-29 19:12:27+00:00,What Was AMD Stock Really Saying Before Its AI Breakout?,0.0,-0.04964359104633331
+AMD,2026-06-29 19:03:30+00:00,The Real Price Of Intel Stock Is Three Years Away,0.0,-0.030702196061611176
+AMD,2026-06-29 18:55:44+00:00,Tesla’s 10% Weight in ARKK Sets Up a Make-or-Break Year for the Innovation ETF,0.0625,0.8169904351234436
+NFLX,2026-06-30 03:14:28+00:00,Is Charter (CHTR) Trading Index Status for Deeper Streaming Integration to Reinforce Its Moat?,0.0,0.5847850441932678
+NFLX,2026-06-29 22:27:05+00:00,Comcast’s NBC Spinoff Raises Questions About Businesses’ Future,0.0,-0.3870985209941864
+NFLX,2026-06-29 22:08:49+00:00,Netflix (NFLX) Lands Spectrum App Store Deal To Widen Streaming Access,0.0,0.904207170009613
+NFLX,2026-06-29 19:59:00+00:00,Comcast Finally Unlocks Value With NBCUniversal Spin-Off. Is the Stock a Buy?,0.07692307692307693,0.13451191782951355
+NFLX,2026-06-29 19:36:53+00:00,Should You Buy Netflix Stock Before July 16?,0.0,0.012565767392516136
+NFLX,2026-06-29 19:26:26+00:00,Comcast Surges on Media Spinoff Plan,0.0,-0.8031034469604492
+NFLX,2026-06-29 16:29:27+00:00,Spotify vs Netflix: One Growth Stock Has an Edge,0.1111111111111111,0.23322340846061707
+NFLX,2026-06-29 15:22:15+00:00,Comcast Sets Company Split. Is More M&A Coming? Telecom Stocks Fall.,-0.08333333333333333,-0.9447120428085327
+NFLX,2026-06-29 14:26:15+00:00,2 Nasdaq 100 Stocks Worth Your Attention and 1 We Brush Off,0.0,0.2609013319015503
+NFLX,2026-06-29 13:51:00+00:00,NFLX Continues to Expand Its Advertising Platform: What's Ahead?,0.1,0.21125908195972443
+JPM,2026-06-30 09:33:17+00:00,JPMorgan Warns Yield-Bearing Stablecoins Could Create 'Shadow Banking' Risks As CLARITY Act Heads To Senate Floor,0.058823529411764705,-0.9405114650726318
+JPM,2026-06-30 07:46:48+00:00,Yen’s Slide Puts Market on Lookout for Japan’s Next Red Line,0.0,-0.7479854822158813
+JPM,2026-06-30 04:30:55+00:00,"NKE Stock In Focus: JPMorgan Doubts Nike’s Turnaround Potential, But Retail Disagrees",0.0,-0.8291926980018616
+JPM,2026-06-30 01:00:00+00:00,America Needs More Weapons. JPMorgan Wants to Add Its Firepower.,0.0,0.3908481001853943
+JPM,2026-06-29 21:22:00+00:00,Supreme Court Makes It Harder for Trump to Meddle With the Fed,0.0,-0.8050221800804138
+JPM,2026-06-29 20:17:00+00:00,"UBS, JPMorgan Lower Lennar (LEN) Targets on Softer Housing Demand and Revised Guidance",-0.07692307692307693,-0.9188410639762878
+JPM,2026-06-29 19:50:28+00:00,Sector Update: Financial Stocks Rise Late Afternoon,0.0,0.2833020091056824
+JPM,2026-06-29 19:08:00+00:00,JPMorgan Supports Crypto Legislation But Warns Of ‘Shadow Banking’,0.0,-0.4473646879196167
+JPM,2026-06-29 17:49:14+00:00,Sector Update: Financial Stocks Advance Monday Afternoon,0.0,0.07097585499286652
+JPM,2026-06-29 17:17:00+00:00,J.P. Morgan unleashes $50 billion buyback after stress test,0.0,0.16356052458286285
+GME,2026-06-30 07:53:20+00:00,3 Profitable Stocks with Questionable Fundamentals,0.2,-0.6317768692970276
+GME,2026-06-29 14:34:15+00:00,3 Stocks Under $50 We Find Risky,0.0,0.04276647791266441
+GME,2026-06-29 13:52:03+00:00,"GameStop reaffirms eBay takeover bid, raises fiscal 2026 outlook",0.0,0.13405728340148926
+GME,2026-06-29 10:50:04+00:00,GameStop Shares Edge Higher as Company Reaffirms Pursuit of eBay Acquisition (GME),0.08333333333333333,0.9120975732803345
+GME,2026-06-28 19:35:00+00:00,Is GameStop the Next Berkshire Hathaway?,0.0,-0.008051417768001556
+GME,2026-06-28 16:06:38+00:00,eBay (EBAY) Rejects GameStop’s Takeover Proposal As Neither Credible Nor Attractive,0.16666666666666666,-0.8183744549751282
+GME,2026-06-28 04:15:16+00:00,Ryan Cohen passes on GameStop payday to keep pushing one acquisition,0.0,0.21408037841320038
+GME,2026-06-27 11:30:01+00:00,eBay vs. Macy's: Which Consumer Stock Is a Better Buy in 2026?,0.08333333333333333,0.05603481084108353
+GME,2026-06-27 01:41:00+00:00,What Investors Should Know About Wendy's Sudden Surge,0.0,0.015439867973327637
+GME,2026-06-27 00:01:54+00:00,"GME Stock Jumps After-Hours — GameStop Hikes FY26 EBITDA Outlook To $600M, Nearly Double Of FY25",0.0,0.7371326088905334
+AMC,2026-06-29 21:45:05+00:00,AMC Entertainment (AMC) Stock Sinks As Market Gains: What You Should Know,0.08333333333333333,-0.25699061155319214
+AMC,2026-06-29 12:05:00+00:00,AMC Global Media (AMCX) Soars 6.7%: Is Further Upside Left in the Stock?,0.0,-0.7860905528068542
+AMC,2026-06-27 17:08:00+00:00,AMC makes bold call that sends its stock crashing,0.0,0.20832467079162598
+AMC,2026-06-27 01:41:00+00:00,What Investors Should Know About Wendy's Sudden Surge,0.0,0.015439867973327637
+AMC,2026-06-26 13:08:10+00:00,AMC (NYSE:AMC) Raises $200 Million To Tackle Debt And Fund Corporate Plans,0.0,0.8491274118423462
+AMC,2026-06-25 21:28:18+00:00,Volatile Trading in Wendy’s Stock Puts Wall Street on Short-Squeeze Watch,-0.07692307692307693,-0.9362373948097229
+AMC,2026-06-25 11:43:44+00:00,Wendy's Short Squeeze Continues. Stock Soars Another 14%.,0.0,-0.8066402673721313
+AMC,2026-06-25 10:41:50+00:00,1 Small-Cap Stock Worth Your Attention and 2 We Brush Off,0.0,0.11010661721229553
+AMC,2026-06-24 20:12:00+00:00,How a CFO Shakeup Turned Wendy’s Into a Meme Stock,0.0,-0.177962064743042
+AMC,2026-06-24 14:48:25+00:00,"AMC Entertainment (AMC): Buy, Sell, or Hold Post Q1 Earnings?",0.0,-0.022758647799491882
+PLTR,2026-06-29 15:57:23+00:00,"Palantir stock is the victim of 'fictional narratives,' Dan Ives explains",0.0,-0.8148714303970337
+PLTR,2026-06-30 09:08:00+00:00,Palantir Stock vs. Sandisk Stock: Wall Street Says Buy One and Sell the Other,0.0,0.024786125868558884
+PLTR,2026-06-30 06:35:00+00:00,Is The Deal Between Nvidia and Palantir a Game Changer?,0.0,-0.04510560631752014
+PLTR,2026-06-30 02:47:00+00:00,5-star analyst gives beaten-down Palantir a surprise verdict,0.0,0.5858227014541626
+PLTR,2026-06-30 00:18:15+00:00,Why Palantir Technologies (PLTR) Stock Is Trading Up Today,0.0,0.39278215169906616
+PLTR,2026-06-29 23:54:15+00:00,Why Zeta Global (ZETA) Stock Is Up Today,0.0,0.2979120910167694
+PLTR,2026-06-29 22:43:28+00:00,Why Palantir Stock Is Up Today,0.0,0.18894889950752258
+PLTR,2026-06-29 21:01:00+00:00,"Comcast, Charter, Rocket Lab, SpaceX, Tesla, and More Stocks That Explain Today’s Market",0.0,-0.0008230675011873245
+PLTR,2026-06-29 20:38:12+00:00,"Stocks to Watch Recap: Comcast, Rocket Lab, Palantir, Verizon",0.0,0.0036218520253896713
+PLTR,2026-06-29 20:07:06+00:00,The Real Engine Behind Snowflake Stock's Reacceleration,0.0,0.042420644313097
+COIN,2026-06-30 01:31:21+00:00,Why U.S. AI Restrictions Could Give China an Unexpected Advantage Following the Android Playbook,0.0,0.01605430245399475
+COIN,2026-06-30 00:30:40+00:00,Coinbase CEO Brian Armstrong Says Tokenized Stocks Could Open US Markets To 4 Billion Unbrokered People,0.0,0.8718997836112976
+COIN,2026-06-29 21:45:06+00:00,"Coinbase Global, Inc. (COIN) Surpasses Market Returns: Some Facts Worth Knowing",0.0,0.09117981791496277
+COIN,2026-06-29 18:55:44+00:00,Tesla’s 10% Weight in ARKK Sets Up a Make-or-Break Year for the Innovation ETF,0.0625,0.8169907331466675
+COIN,2026-06-29 17:53:00+00:00,"Kalshi And Polymarket Could Become Takeover Targets, Says Bernstein",0.0,0.05423853173851967
+COIN,2026-06-29 13:00:07+00:00,"Coinbase Global, Inc. (COIN) is Attracting Investor Attention: Here is What You Should Know",0.0,0.04741130396723747
+COIN,2026-06-29 12:30:00+00:00,"Bitcoin Holds Below $60,000 as Cryptos Slide",-0.16666666666666666,-0.8493956327438354
+COIN,2026-06-29 12:18:15+00:00,2 Large-Cap Stocks with Competitive Advantages and 1 Facing Headwinds,0.2222222222222222,0.7619792222976685
+COIN,2026-06-29 11:50:53+00:00,Morning Minute: Bitcoin Headed for Rare Back-to-Back Quarterly Loss,-0.09090909090909091,-0.707655668258667
+COIN,2026-06-28 15:35:00+00:00,"As Stablecoins Keep Growing, These 2 Stocks Benefit",0.14285714285714285,0.657062292098999
+RIVN,2026-06-30 00:25:00+00:00,You Can Do Better Than SpaceX Right Now. Here Are 2 Stocks to Buy Instead.,0.07142857142857142,0.030732259154319763
+RIVN,2026-06-29 18:30:21+00:00,"Tesla Jumps 8%, Rivian and Lucid Rise 7% as EV Stocks Ride a Tech Rebound",0.0,0.7238542437553406
+RIVN,2026-06-29 17:22:57+00:00,3 EV Stocks To Buy This Month,0.0,0.06860857456922531
+RIVN,2026-06-29 17:02:11+00:00,Rivian Posts Worst Scores On Quality Study (Maybe),0.0,-0.933510422706604
+RIVN,2026-06-29 10:00:00+00:00,Warner Discovery boss is again among highest-paid CEOs in America,0.0,0.517491340637207
+RIVN,2026-06-28 00:31:14+00:00,"Rivian R1T Is What Tesla Should Have Made Instead Of The Cybertruck, Pickup Skeptic James May Says He's 'Converted'",0.0,0.21234634518623352
+RIVN,2026-06-27 19:25:00+00:00,Prediction: Buying Rivian Stock Today Could Set You Up for Life,0.0,0.2171572744846344
+RIVN,2026-06-27 01:21:59+00:00,"More Layoffs, Acquisitions, and SpaceX Becomes AI Company",-0.125,-0.7092412114143372
+RIVN,2026-06-27 01:00:00+00:00,Is the Rivian R2 America’s Next Great SUV?,0.0,0.12265755236148834
+RIVN,2026-06-26 18:01:12+00:00,"A $24,950 Electric Pickup Truck? Bezos-Backed Company Ready To Take On Tesla",0.0,0.223641037940979
